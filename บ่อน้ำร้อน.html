@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>บ่อน้ำร้อนรักษะวาริน | สถานที่ท่องเที่ยวในจังหวัดระนอง</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="สถานที่ท่องเที่ยว.css">
+
+ 
+</head>
+
+<body>
+
+    <!-- หัวข้อเว็บไซต์ -->
+    <header class="header">
+        <div class="header-inner">
+            <a class="back-link" href="สถานที่ท่องเที่ยว.html">← กลับหน้าหลัก</a><br>
+            <span class="badge">♨️ แช่น้ำแร่ธรรมชาติ</span>
+            <h1>บ่อน้ำร้อนรักษะวาริน</h1>
+            <p>ธรรมชาติบำบัดกลางเมืองระนอง</p>
+        </div>
+        <svg class="wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0,64 C240,120 480,0 720,48 C960,96 1200,110 1440,50 L1440,120 L0,120 Z"></path>
+        </svg>
+    </header>
+
+    <!-- เมนูหลัก (เหมือนหน้าแรก) -->
+    <main class="menu-container">
+
+        <div class="dropdown">
+            <button class="dropbtn"><span class="icon">🏝️</span>สถานที่ท่องเที่ยว<span class="arrow">▾</span></button>
+            <div class="dropdown-content">
+                <a href="บ่อน้ำร้อน.html">บ่อน้ำร้อนรักษะวาริน</a>
+                <a href="#">ภูเขาหญ้า</a>
+                <a href="#">น้ำตกหงาว</a>
+                <a href="#">น้ำตกปุญญบาล</a>
+            </div>
+        </div>
+
+        <div class="dropdown">
+            <button class="dropbtn"><span class="icon">🍽️</span>ร้านอาหาร<span class="arrow">▾</span></button>
+            <div class="dropdown-content">
+                <a href="#">ร้านอาหารท้องถิ่น</a>
+                <a href="#">ร้านอาหารทะเล</a>
+                <a href="#">คาเฟ่</a>
+                <a href="#">ร้านอาหารยอดนิยม</a>
+            </div>
+        </div>
+
+        <div class="dropdown">
+            <button class="dropbtn"><span class="icon">🏨</span>โรงแรม<span class="arrow">▾</span></button>
+            <div class="dropdown-content">
+                <a href="#">โรงแรม 5 ดาว</a>
+                <a href="#">รีสอร์ต</a>
+                <a href="#">ที่พักราคาประหยัด</a>
+                <a href="#">โฮมสเตย์</a>
+            </div>
+        </div>
+
+        <div class="dropdown">
+            <button class="dropbtn"><span class="icon">🛍️</span>ร้านค้า<span class="arrow">▾</span></button>
+            <div class="dropdown-content">
+                <a href="#">ร้านสะดวกซื้อ</a>
+                <a href="#">ตลาดท้องถิ่น</a>
+                <a href="#">ร้านขายของ</a>
+                <a href="#">ห้างสรรพสินค้า</a>
+            </div>
+        </div>
+
+        <div class="dropdown">
+            <button class="dropbtn"><span class="icon">🎁</span>ร้านของฝาก<span class="arrow">▾</span></button>
+            <div class="dropdown-content">
+                <a href="#">ของฝากขึ้นชื่อ</a>
+                <a href="#">ขนมพื้นเมือง</a>
+                <a href="#">สินค้าท้องถิ่น</a>
+                <a href="#">ของที่ระลึก</a>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- เนื้อหา -->
+    <section class="content">
+        <h2>เกี่ยวกับบ่อน้ำร้อนรักษะวาริน</h2>
+
+        <!-- ข้อมูลสรุป -->
+        <div class="facts">
+            <div class="fact">
+                <div class="fact-icon">🌡️</div>
+                <div class="fact-value">ประมาณ 65 °C</div>
+                <div class="fact-label">อุณหภูมิน้ำเฉลี่ยที่บ่อธรรมชาติ</div>
+            </div>
+            <div class="fact">
+                <div class="fact-icon">♨️</div>
+                <div class="fact-value">3 บ่อ</div>
+                <div class="fact-label">บ่อพ่อ บ่อแม่ บ่อลูก</div>
+            </div>
+            <div class="fact">
+                <div class="fact-icon">🆓</div>
+                <div class="fact-value">เข้าใช้ฟรี</div>
+                <div class="fact-label">ส่วนแช่ตัว/แช่เท้าสาธารณะ</div>
+            </div>
+            <div class="fact">
+                <div class="fact-icon">📍</div>
+                <div class="fact-value">กลางเมืองระนอง</div>
+                <div class="fact-label">ในสวนสาธารณะรักษะวาริน</div>
+            </div>
+        </div>
+
+        <!-- แถวบน: รูปภาพ (ซ้าย) + เนื้อหา (ขวา) -->
+        <div class="content-row">
+            <figure class="image-box">
+                <!-- ใส่รูปจริง: ลบ div ด้านล่างนี้ แล้วใช้
+                     <img src="picture/hotspring.jpg" alt="บ่อน้ำร้อนรักษะวาริน"> -->
+                <img src="picture/images.jpe" alt="จังหวัดระนอง">
+            </figure>
+
+            <div class="content-text">
+                <h3>ภาพรวม</h3>
+                <p>บ่อน้ำร้อนรักษะวารินเป็นบ่อน้ำร้อนที่เกิดขึ้นเองตามธรรมชาติ ตั้งอยู่ในสวนสาธารณะรักษะวารินใจกลางเมืองระนอง เดินทางมาง่าย ไม่ต้องออกไปไกลจากตัวเมือง</p>
+                <p>น้ำแร่ร้อนจากบ่อธรรมชาติถูกต่อท่อมายังบ่อส่วนกลาง ให้ผู้มาเยือนแช่ตัวหรือแช่เท้าผ่อนคลายได้ตามสะดวก</p>
+            </div>
+        </div>
+
+        <!-- แถวล่าง: เนื้อหาเต็มความกว้าง -->
+        <div class="content-full">
+            <h3>บ่อน้ำร้อนธรรมชาติ 3 บ่อ</h3>
+            <p>ภายในพื้นที่มีบ่อน้ำร้อนธรรมชาติ 3 บ่อ ได้แก่ บ่อพ่อ บ่อแม่ และบ่อลูก ซึ่งเป็นที่มาของการเดินชมและถ่ายรูปยอดนิยมของนักท่องเที่ยว</p>
+
+            <h3>สิ่งที่ทำได้</h3>
+            <p>แช่เท้าหรือแช่ตัวในบ่อส่วนกลาง เดินเล่นชมบรรยากาศในสวน และมีร้านอาหาร ร้านคาเฟ่ ร้านของฝากให้แวะพักระหว่างทาง ผู้ที่ต้องการความเป็นส่วนตัวมีบริการแช่น้ำแร่แบบเสียค่าบริการ</p>
+
+            <h3>คำแนะนำก่อนไป</h3>
+            <p>น้ำที่บ่อธรรมชาติร้อนจัด ควรแช่ในบ่อส่วนกลางที่ปรับอุณหภูมิไว้สำหรับผู้เข้าใช้ และระวังไม่สัมผัสน้ำที่ไหลมาจากบ่อต้นทางโดยตรง</p>
+
+            <div class="tip">
+                <p>💡 ระนองเป็นเมืองที่ฝนตกชุก (ที่มาของคำว่า "ฝนแปดแดดสี่") ควรพกร่มหรือเสื้อกันฝน และถ้าไปช่วงเที่ยงอากาศจะร้อนมาก เหมาะกับช่วงเช้าหรือเย็นมากกว่า</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">เว็บไซต์ท่องเที่ยวในจังหวัดระนองที่แนะนำ</footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
