@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>น้ำตกหงาว | สถานที่ท่องเที่ยวในจังหวัดระนอง</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="สถานที่ท่องเที่ยว.css">
+
+    <!-- สไตล์เพิ่มเติมเฉพาะหน้านี้ -->
+    <style>
+        .back-link {
+            display: inline-block;
+            margin-bottom: 18px;
+            padding: 6px 18px;
+            border-radius: 999px;
+            background: rgba(255,255,255,.18);
+            backdrop-filter: blur(6px);
+            color: #fff;
+            text-decoration: none;
+            font-size: .9rem;
+            transition: background .25s;
+        }
+        .back-link:hover { background: rgba(255,255,255,.32); }
+
+        /* การ์ดข้อมูลสรุป */
+        .facts {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+            gap: 16px;
+            margin: 10px 0 30px;
+        }
+        .fact {
+            padding: 20px 18px;
+            border-radius: var(--radius);
+            background: #e6f7fa;
+            text-align: center;
+        }
+        .fact .fact-icon { font-size: 1.9rem; }
+        .fact .fact-value {
+            margin-top: 6px;
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: var(--teal-700);
+        }
+        .fact .fact-label { font-size: .9rem; font-weight: 300; }
+    </style>
+</head>
+
+<body>
+
+    <!-- หัวข้อเว็บไซต์ -->
+    <header class="header">
+        <div class="header-inner">
+            <a class="back-link" href="index.html">← กลับหน้าหลัก</a><br>
+            <span class="badge">💦 น้ำตกกลางป่า</span>
+            <h1>น้ำตกหงาว</h1>
+            <h2>ที่แนะนำ</h2>
+            <p>น้ำตกสูงริมถนนเพชรเกษม ในอุทยานแห่งชาติน้ำตกหงาว</p>
+        </div>
+        <svg class="wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0,64 C240,120 480,0 720,48 C960,96 1200,110 1440,50 L1440,120 L0,120 Z"></path>
+        </svg>
+    </header>
+
+    <!-- เมนูหลัก -->
+    <main class="menu-container">
+
+        <div class="dropdown">
+            <button class="dropbtn"><span class="icon">🏝️</span>สถานที่ท่องเที่ยว<span class="arrow">▾</span></button>
+            <div class="dropdown-content">
+                <a href="บ่อน้ำร้อน.html">บ่อน้ำร้อนรักษะวาริน</a>
+                <a href="ภูเขาหญ้า.html">ภูเขาหญ้า</a>
+                <a href="น้ำตกหงาว.html">น้ำตกหงาว</a>
+                <a href="ranong.html">เกาะพยาม</a>
+                <a href="ranong.html">เกาะช้าง</a>
+            </div>
+        </div>
+
+        <div class="dropdown">
+            <button class="dropbtn"><span class="icon">🏨</span>โรงแรม<span class="arrow">▾</span></button>
+            <div class="dropdown-content">
+                <a href="#">โรงแรม 5 ดาว</a>
+                <a href="#">รีสอร์ต</a>
+                <a href="#">ที่พักราคาประหยัด</a>
+                <a href="#">โฮมสเตย์</a>
+            </div>
+        </div>
+
+        <div class="dropdown">
+            <button class="dropbtn"><span class="icon">🍽️</span>ร้านอาหาร<span class="arrow">▾</span></button>
+            <div class="dropdown-content">
+                <a href="#">ร้านอาหารท้องถิ่น</a>
+                <a href="#">ร้านอาหารทะเล</a>
+                <a href="#">คาเฟ่</a>
+                <a href="#">ร้านอาหารยอดนิยม</a>
+            </div>
+        </div>
+
+        <div class="dropdown">
+            <button class="dropbtn"><span class="icon">🛍️</span>คาเฟ่<span class="arrow">▾</span></button>
+            <div class="dropdown-content">
+                <a href="#">ร้านสะดวกซื้อ</a>
+                <a href="#">ตลาดท้องถิ่น</a>
+                <a href="#">ร้านขายของ</a>
+                <a href="#">ห้างสรรพสินค้า</a>
+            </div>
+        </div>
+
+        <div class="dropdown">
+            <button class="dropbtn"><span class="icon">🎁</span>ร้านของฝาก<span class="arrow">▾</span></button>
+            <div class="dropdown-content">
+                <a href="#">ของฝากขึ้นชื่อ</a>
+                <a href="#">ขนมพื้นเมือง</a>
+                <a href="#">สินค้าท้องถิ่น</a>
+                <a href="#">ของที่ระลึก</a>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- พื้นที่เขียนเนื้อหา -->
+    <section class="content">
+        <h2>รู้จักน้ำตกหงาว</h2>
+
+        <!-- ข้อมูลสรุป -->
+        <div class="facts">
+            <div class="fact">
+                <div class="fact-icon">📍</div>
+                <div class="fact-value">ต.หงาว อ.เมืองระนอง</div>
+                <div class="fact-label">อุทยานแห่งชาติน้ำตกหงาว</div>
+            </div>
+            <div class="fact">
+                <div class="fact-icon">🚗</div>
+                <div class="fact-value">ราว 12 กม.</div>
+                <div class="fact-label">ทางใต้ของตัวเมืองระนอง</div>
+            </div>
+            <div class="fact">
+                <div class="fact-icon">⏰</div>
+                <div class="fact-value">08.30–16.30 น.</div>
+                <div class="fact-label">เปิดทุกวัน</div>
+            </div>
+            <div class="fact">
+                <div class="fact-icon">🎟️</div>
+                <div class="fact-value">20 บาท</div>
+                <div class="fact-label">ผู้ใหญ่ชาวไทย (ต่างชาติ 100 บาท)</div>
+            </div>
+        </div>
+
+        <!-- แถวบน: รูปภาพ (ซ้าย) + เนื้อหา (ขวา) -->
+        <div class="content-row">
+            <figure class="image-box">
+                <!-- ใส่รูปจริง: ลบ div ด้านล่างนี้ แล้วใช้
+                     <img src="picture/ชื่อไฟล์รูป.jpg" alt="น้ำตกหงาว"> -->
+                <img src="picture/namtoknao.jpe" alt="น้ำตกหงาว">
+            </figure>
+
+            <div class="content-text">
+                <h3>หัวข้อเนื้อหา</h3>
+                <p>น้ำตกหงาวเป็นน้ำตกสูงที่ไหลลงมาตามหน้าผาหินปูนริมถนนเพชรเกษม ห่างจากตัวเมืองระนองไปทางใต้ประมาณ 12 กิโลเมตร มองเห็นได้ไกล ๆ จากถนนก่อนถึงประตูทางเข้า อยู่ภายในอุทยานแห่งชาติน้ำตกหงาว</p>
+                <p>จากลานจอดรถมีทางเดินคอนกรีตสั้น ๆ ที่แทบเป็นพื้นราบไปยังน้ำตกชั้นล่างและแอ่งน้ำหลัก ใช้เวลาเดินประมาณ 10–15 นาที จึงเป็นน้ำตกที่เข้าถึงง่ายแห่งหนึ่งของจังหวัด</p>
+                <p>บริเวณอุทยานร่มรื่น มีเส้นทางเดินศึกษาธรรมชาติระยะสั้น และอาจพบสัตว์ป่าท้องถิ่น เช่น ลิง กระรอก และนกป่า เหมาะกับการมาพักผ่อนในบรรยากาศเงียบสงบ</p>
+            </div>
+        </div>
+
+        <!-- แถวล่าง: เนื้อหาเต็มความกว้าง -->
+        <div class="content-full">
+            <h3>คำแนะนำก่อนไป</h3>
+            <p>จุดชมวิวที่สูงขึ้นไปต้องปีนป่ายผ่านหินเปียกและรากไม้ ควรสวมรองเท้าที่แน่นหนา ไม่ควรใส่รองเท้าแตะ และระวังพื้นลื่นเป็นพิเศษ</p>
+            <p>ปริมาณน้ำเปลี่ยนไปตามฤดูกาล ช่วงหน้าฝนน้ำมากและน้ำตกดูอลังการ ส่วนช่วงหน้าแล้งน้ำอาจน้อยลงมาก ค่าเข้าชมของอุทยานอาจมีการเปลี่ยนแปลง ควรเช็กข้อมูลล่าสุดก่อนเดินทาง</p>
+        </div>
+    </section>
+
+    <footer class="footer">เว็บไซต์ท่องเที่ยวในจังหวัดระนองที่แนะนำ</footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
