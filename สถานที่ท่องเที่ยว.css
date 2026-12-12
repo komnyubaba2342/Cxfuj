@@ -15,7 +15,7 @@ body {
     color: var(--text);
     background:
         linear-gradient(rgba(255,255,255,.80), rgba(255,255,255,.80)),
-        url("picture/201811125782cbba05757cf5b2546f22b1a4e0d9153054.jpg") center / cover fixed no-repeat;
+        url("201811125782cbba05757cf5b2546f22b1a4e0d9153054.jpg") center / cover fixed no-repeat;
     min-height: 100vh;
     display: flex;
     flex-direction: column;
@@ -29,7 +29,7 @@ body {
     padding: 80px 20px 140px;
     background:
     linear-gradient(rgba(6,63,74,.55), rgba(6,63,74,.55)),
-    url("picture/ranogna.png") center / cover no-repeat;
+    url("ranogna.png") center / cover no-repeat;
 }
 
 .header-inner { max-width: 800px; margin: 0 auto; }
